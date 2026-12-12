@@ -3,20 +3,15 @@
 
 
 <div class="service-fee-content">
-
 <!-- 扁平科技感风格 - 服务费业务背景页面 -->
-
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
 </head>
 <body class="min-h-screen pb-16" style="background: #FFFFFF;">
-  
   <!-- Header -->
   <header class="gradient-bg text-white py-12 px-6" style="margin: -24px -24px 24px -24px;">
     <div style="max-width: 1200px; margin: 0 auto;">
@@ -30,13 +25,10 @@
       <p style="color: rgba(255,255,255,0.8); font-size: 1.125rem; max-width: 48rem;">深入解析箭牌工程渠道的业务模式与费用结算体系</p>
     </div>
   </header>
-
   <main style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
-    
     <!-- 业务模式概述 -->
     <section style="margin-bottom: 48px;">
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
-        
         <!-- 直营工程 -->
         <div class="card">
           <div class="flex items-start gap-4 mb-6">
@@ -71,7 +63,6 @@
             </ul>
           </div>
         </div>
-
         <!-- 引荐工程 -->
         <div class="card">
           <div class="flex items-start gap-4 mb-6">
@@ -110,7 +101,6 @@
         </div>
       </div>
     </section>
-
     <!-- 两种模式对比 -->
     <section style="margin-bottom: 48px; background: #F5F7FA; border-radius: 24px; padding: 32px;">
       <h2 style="font-size: 1.75rem; font-weight: 700; color: rgb(17,24,39); margin-bottom: 8px; display: flex; align-items: center; gap: 12px;">
@@ -118,7 +108,6 @@
         两种业务模式对比
       </h2>
       <p style="color: #6B7280; margin-bottom: 24px;">传统经销商模式 vs 直签/引荐工程模式</p>
-      
       <div style="overflow-x: auto;">
         <table class="table-custom" style="width: 100%; border-collapse: collapse; background: white; border-radius: 16px; overflow: hidden;">
           <thead>
@@ -158,14 +147,12 @@
         </table>
       </div>
     </section>
-
     <!-- 服务费计算规则 -->
     <section style="margin-bottom: 48px;">
       <h2 style="font-size: 1.75rem; font-weight: 700; color: rgb(17,24,39); margin-bottom: 24px; display: flex; align-items: center; gap: 12px;">
         <i class="fas fa-calculator" style="color: #0499FD;"></i>
         工程服务费计算规则
       </h2>
-      
       <!-- 核心公式 -->
       <div class="formula-box" style="text-align: center; margin-bottom: 32px;">
         <p style="color: #6B7280; margin-bottom: 12px; font-size: 1.125rem;">工程服务费</p>
@@ -177,14 +164,12 @@
           即：工程合同金额与经销商金额的差额部分
         </p>
       </div>
-
       <!-- 计算示例 -->
       <div style="background: white; border-radius: 24px; padding: 32px; border: 1px solid #E5E7EB;">
         <h3 style="font-size: 1.25rem; font-weight: 700; color: rgb(17,24,39); margin-bottom: 24px; display: flex; align-items: center; gap: 8px;">
           <i class="fas fa-table" style="color: #0499FD;"></i>
           计算示例
         </h3>
-        
         <div style="overflow-x: auto;">
           <table class="table-custom" style="width: 100%; border-collapse: collapse; border-radius: 16px; overflow: hidden;">
             <thead>
@@ -229,7 +214,6 @@
             </tbody>
           </table>
         </div>
-
         <!-- 数据卡片 -->
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 32px;">
           <div style="background: #F5F7FA; border-radius: 16px; padding: 24px; text-align: center;">
@@ -251,7 +235,6 @@
         </div>
       </div>
     </section>
-
     <!-- 业务流程图 -->
     <section style="margin-bottom: 48px;">
       <h2 style="font-size: 1.75rem; font-weight: 700; color: rgb(17,24,39); margin-bottom: 8px; display: flex; align-items: center; gap: 12px;">
@@ -262,7 +245,6 @@
         <i class="fas fa-exclamation-circle" style="color: #F59E0B; margin-right: 4px;"></i>
         服务费在商品发出签收后开始计算，但必须在收到工程方货款后才能兑现给服务商
       </p>
-
       <!-- 阶段一：合同签订 -->
       <div style="margin-bottom: 32px;">
         <span class="phase-badge" style="margin-bottom: 16px; display: inline-block;">📝 第一阶段：合同签订</span>
@@ -290,7 +272,6 @@
           </div>
         </div>
       </div>
-
       <!-- 阶段二：订单执行 -->
       <div style="margin-bottom: 32px;">
         <span class="phase-badge" style="background: linear-gradient(135deg, #10B981 0%, #059669 100%); margin-bottom: 16px; display: inline-block;">⚙️ 第二阶段：订单执行（系统流转）</span>
@@ -339,7 +320,6 @@
           </div>
         </div>
       </div>
-
       <!-- 阶段三：签收与报销 -->
       <div style="margin-bottom: 32px;">
         <span class="phase-badge" style="background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%); margin-bottom: 16px; display: inline-block;">📦 第三阶段：签收与报销</span>
@@ -374,7 +354,6 @@
           </div>
         </div>
       </div>
-
       <!-- 阶段四：服务费兑现 -->
       <div style="margin-bottom: 32px;">
         <span class="phase-badge" style="background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%); margin-bottom: 16px; display: inline-block;">💰 第四阶段：服务费兑现</span>
@@ -390,7 +369,6 @@
                 <p style="color: #6B7280; font-size: 0.875rem;">服务商对货款进行认领，即将收款和发货商品进行勾稽关联</p>
               </div>
             </div>
-            
             <!-- 右侧：兑现条件 -->
             <div>
               <h4 style="font-weight: 700; color: rgb(17,24,39); margin-bottom: 16px; display: flex; align-items: center; gap: 8px;">
@@ -409,7 +387,6 @@
               </div>
             </div>
           </div>
-          
           <!-- 最终步骤 -->
           <div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid #E5E7EB;">
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
@@ -432,7 +409,6 @@
         </div>
       </div>
     </section>
-
     <!-- 关键要点总结 -->
     <section style="margin-bottom: 32px;">
       <div style="background: linear-gradient(135deg, #0499FD 0%, #0284E8 100%); border-radius: 24px; padding: 32px; color: white;">
@@ -459,19 +435,15 @@
         </div>
       </div>
     </section>
-
   </main>
-
   <!-- Footer -->
   <footer style="background: #F9FAFB; padding: 32px 24px; margin-top: 48px;">
     <div style="max-width: 1200px; margin: 0 auto; text-align: center; color: #9CA3AF; font-size: 0.875rem;">
       <p>箭牌工程服务费业务体系 · 服务费业务背景</p>
     </div>
   </footer>
-
 </body>
 </html>
-
 </div>
 
 <div id="biz-flow" style="display:none;">
